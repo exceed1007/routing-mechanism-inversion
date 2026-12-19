@@ -58,6 +58,7 @@ paper2_inversion/
     run_experiments.py   --only e1,e1rep,e2,... | --quick
     summarize.py         打印论文表格所需的统计量
     stats_repeats.py     重复实验的均值±标准差与配对 Wilcoxon 检验
+    slack_stats.py       随机表达式与模板种子的归一化松弛 s 的量级
   data/             18 个 GraphML（与 paper1 共用来源）
   results/tables/   e1_benchmark, e1_repeats, e2_identifiability, e3_multimodal, e4_policy,
                     e5_propagation, e6_simulator, e7_weight, e7_slack, e8_ablation,
@@ -76,6 +77,7 @@ cd paper2_inversion
 ../.venv/Scripts/python.exe scripts/run_experiments.py --quick         # 快速自检
 ../.venv/Scripts/python.exe scripts/summarize.py                       # 打印各表统计
 ../.venv/Scripts/python.exe scripts/stats_repeats.py                   # 重复实验：均值±标准差、配对 Wilcoxon p
+../.venv/Scripts/python.exe scripts/slack_stats.py                      # 松弛 s 的分布（第IV-A、VI-H节）
 ../.venv/Scripts/python.exe -c "import sys; sys.path.insert(0,'.'); from src import plotting as P; [ (P.set_lang(l), P.make_figures('results')) for l in ('en','zh') ]"
 ```
 

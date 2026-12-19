@@ -31,6 +31,7 @@ scripts/
   run_experiments.py     runs the suite and writes results/tables + results/figures
   summarize.py           prints the statistics behind each table of the paper
   stats_repeats.py       mean +- standard deviation and paired Wilcoxon tests for the repeated runs
+  slack_stats.py         scale of the normalised slack s for random expressions and template seeds
 data/                    18 Internet Topology Zoo graphs used in the paper
 results/tables/          one CSV per experiment
 results/figures/         figures as PNG and PDF
@@ -69,6 +70,7 @@ deviation over seeds, paired Wilcoxon signed-rank tests on the same instances):
 ```
 python scripts/summarize.py
 python scripts/stats_repeats.py
+python scripts/slack_stats.py
 ```
 
 Regenerate the figures in both languages:
