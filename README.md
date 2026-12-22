@@ -10,8 +10,6 @@ selection-rule distillation and exception-learning routines, the propagation-mec
 timer estimators, the event-driven emulator, and the scripts that regenerate every table
 and figure reported in Section VI of the paper.
 
-A Chinese description of the same material is in `README_zh.md`.
-
 The repository also hosts `paper3_twin_fuzzing/`, an independent study of a calibrated
 multi-source digital twin for mechanism-level routing faults; see its own README.
 
