@@ -31,9 +31,6 @@ scripts/
   stats_repeats.py       mean +- standard deviation and paired Wilcoxon tests for the repeated runs
   slack_stats.py         scale of the normalised slack s for random expressions and template seeds
 data/                    18 Internet Topology Zoo graphs used in the paper
-results/tables/          one CSV per experiment
-results/figures/         figures as PNG and PDF
-results/figures_zh/      the same figures with Chinese labels
 ```
 
 ## Requirements
