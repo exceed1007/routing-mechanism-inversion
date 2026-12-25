@@ -1,5 +1,0 @@
-topo,defect,exact,fid_cal,fid_nom,cal_time,margin,entropy
-Ibm,timer,True,1.0,0.5708,1.602,0.0,3.1443
-Ibm,zeroadv,True,0.9771,0.7354,1.719,0.00152,3.1639
-Ibm,nosplit,False,0.9875,1.0,1.689,0.00304,3.1278
-Ibm,metric,True,1.0,1.0,1.721,0.00152,3.1231

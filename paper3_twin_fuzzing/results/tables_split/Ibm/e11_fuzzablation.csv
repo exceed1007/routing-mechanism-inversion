@@ -1,5 +1,0 @@
-topo,defect,variant,success,n_success,n_bins
-Ibm,zeroadv,coverage,1.0,44,99
-Ibm,zeroadv,success-only,0.0,0,0
-Ibm,metric,coverage,0.25,3,137
-Ibm,metric,success-only,0.0,0,0

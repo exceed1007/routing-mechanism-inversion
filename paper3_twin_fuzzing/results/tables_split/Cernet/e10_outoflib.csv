@@ -1,3 +1,0 @@
-topo,fault,exact,fid,est_hold,est_w2,default_est,elicit,transfer,n_repro
-Cernet,hold5,False,0.9896,8,1.5,False,1.0,1.0,4
-Cernet,w07,False,1.0,1,1.5,True,0.0,0.0,0

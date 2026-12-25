@@ -1,5 +1,0 @@
-topo,defect,variant,success,n_success,n_bins
-Internetmci,zeroadv,coverage,1.0,211,105
-Internetmci,zeroadv,success-only,1.0,877,0
-Internetmci,metric,coverage,1.0,107,156
-Internetmci,metric,success-only,0.0,0,0

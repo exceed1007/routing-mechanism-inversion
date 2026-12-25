@@ -1,5 +1,0 @@
-topo,defect,exact,fid_cal,fid_nom,cal_time,margin,entropy
-Internetmci,timer,True,1.0,0.575,2.761,0.0,3.1571
-Internetmci,zeroadv,False,0.9062,0.4625,2.954,0.00461,3.165
-Internetmci,nosplit,True,0.9896,0.9896,2.796,0.01152,3.149
-Internetmci,metric,False,0.7438,0.7042,2.761,0.03456,3.1707

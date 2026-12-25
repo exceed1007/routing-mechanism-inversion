@@ -1,5 +1,0 @@
-topo,defect,variant,success,n_success,n_bins
-Cesnet1993,zeroadv,coverage,1.0,42,71
-Cesnet1993,zeroadv,success-only,0.0,0,0
-Cesnet1993,metric,coverage,0.0,0,81
-Cesnet1993,metric,success-only,0.0,0,0

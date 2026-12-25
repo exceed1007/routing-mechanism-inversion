@@ -1,3 +1,0 @@
-topo,fault,exact,fid,est_hold,est_w2,default_est,elicit,transfer,n_repro
-Internetmci,hold5,False,0.9042,8,1.5,False,1.0,0.0,4
-Internetmci,w07,False,0.7625,1,0.0,False,0.75,0.0,3
