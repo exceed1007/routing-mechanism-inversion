@@ -1,0 +1,5 @@
+topo,defect,exact,fid_cal,fid_nom,cal_time,margin,entropy
+Cernet,timer,True,1.0,1.0,1.401,0.0,3.1656
+Cernet,zeroadv,True,1.0,0.9271,1.526,0.0,3.1713
+Cernet,nosplit,True,1.0,1.0,1.59,0.0,3.1744
+Cernet,metric,False,1.0,1.0,1.517,0.0,3.1662

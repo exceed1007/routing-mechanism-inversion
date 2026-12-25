@@ -1,0 +1,11 @@
+topo,defect,variant,success,exact,fid
+AttMpls,zeroadv,oracle,1.0,True,0.9938
+AttMpls,zeroadv,calibrated,0.85,False,0.9521
+AttMpls,zeroadv,obs30,0.85,False,0.9521
+AttMpls,zeroadv,motion20,0.0,False,0.7479
+AttMpls,zeroadv,sparse,1.0,True,0.9938
+AttMpls,metric,oracle,0.2,True,0.9563
+AttMpls,metric,calibrated,0.2,True,0.9563
+AttMpls,metric,obs30,0.2,True,0.9563
+AttMpls,metric,motion20,0.2,True,0.9563
+AttMpls,metric,sparse,0.0,False,0.5813

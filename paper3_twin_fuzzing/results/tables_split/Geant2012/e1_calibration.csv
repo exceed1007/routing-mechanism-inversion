@@ -1,0 +1,5 @@
+topo,defect,exact,fid_cal,fid_nom,cal_time,margin,entropy
+Geant2012,timer,True,1.0,0.9521,1.689,0.0,3.1668
+Geant2012,zeroadv,False,0.9771,0.6979,1.59,0.00456,3.1411
+Geant2012,nosplit,True,1.0,0.4896,1.694,0.01824,3.1683
+Geant2012,metric,True,1.0,0.9688,1.656,0.01672,3.1564

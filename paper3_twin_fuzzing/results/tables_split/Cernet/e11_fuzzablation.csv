@@ -1,0 +1,5 @@
+topo,defect,variant,success,n_success,n_bins
+Cernet,zeroadv,coverage,0.5,1,102
+Cernet,zeroadv,success-only,0.0,0,0
+Cernet,metric,coverage,0.0,0,129
+Cernet,metric,success-only,0.0,0,0

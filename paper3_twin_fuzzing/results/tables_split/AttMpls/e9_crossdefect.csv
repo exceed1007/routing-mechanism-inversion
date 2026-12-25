@@ -1,0 +1,13 @@
+topo,train_defect,test_defect,success,steps
+AttMpls,timer,zeroadv,1.0,1.0
+AttMpls,timer,nosplit,0.0,
+AttMpls,timer,metric,0.0,
+AttMpls,zeroadv,timer,1.0,3.0
+AttMpls,zeroadv,nosplit,0.0,
+AttMpls,zeroadv,metric,0.0,
+AttMpls,nosplit,timer,1.0,3.0
+AttMpls,nosplit,zeroadv,1.0,2.0
+AttMpls,nosplit,metric,0.0,
+AttMpls,metric,timer,0.0,
+AttMpls,metric,zeroadv,0.0,
+AttMpls,metric,nosplit,0.0,

@@ -1,0 +1,13 @@
+topo,train_defect,test_defect,success,steps
+Internetmci,timer,zeroadv,1.0,1.75
+Internetmci,timer,nosplit,0.0,
+Internetmci,timer,metric,0.0,
+Internetmci,zeroadv,timer,1.0,3.0
+Internetmci,zeroadv,nosplit,0.75,2.0
+Internetmci,zeroadv,metric,1.0,2.0
+Internetmci,nosplit,timer,0.75,3.0
+Internetmci,nosplit,zeroadv,0.0,
+Internetmci,nosplit,metric,0.25,2.0
+Internetmci,metric,timer,0.75,3.0
+Internetmci,metric,zeroadv,0.0,
+Internetmci,metric,nosplit,0.5,2.0

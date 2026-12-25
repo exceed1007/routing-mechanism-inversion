@@ -1,0 +1,3 @@
+topo,fault,exact,fid,est_hold,est_w2,default_est,elicit,transfer,n_repro
+Geant2012,hold5,False,0.9146,8,1.5,False,1.0,1.0,4
+Geant2012,w07,False,1.0,1,1.5,True,0.0,0.0,0

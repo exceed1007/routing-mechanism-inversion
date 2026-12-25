@@ -1,0 +1,17 @@
+topo,n,m,defect,method,time,cal_time
+Cesnet1993,10,9,timer,ppo-L,8.483,0.75
+Cesnet1993,10,9,timer,ppo-P,10.396,0.75
+Cesnet1993,10,9,timer,ppo-S,5.025,0.75
+Cesnet1993,10,9,timer,ppo-all,5.275,0.75
+Cesnet1993,10,9,zeroadv,ppo-L,9.034,0.768
+Cesnet1993,10,9,zeroadv,ppo-P,10.52,0.768
+Cesnet1993,10,9,zeroadv,ppo-S,6.056,0.768
+Cesnet1993,10,9,zeroadv,ppo-all,6.753,0.768
+Cesnet1993,10,9,nosplit,ppo-L,9.68,0.729
+Cesnet1993,10,9,nosplit,ppo-P,10.571,0.729
+Cesnet1993,10,9,nosplit,ppo-S,9.869,0.729
+Cesnet1993,10,9,nosplit,ppo-all,9.966,0.729
+Cesnet1993,10,9,metric,ppo-L,9.843,0.746
+Cesnet1993,10,9,metric,ppo-P,10.263,0.746
+Cesnet1993,10,9,metric,ppo-S,10.005,0.746
+Cesnet1993,10,9,metric,ppo-all,9.871,0.746

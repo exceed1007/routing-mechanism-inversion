@@ -1,0 +1,11 @@
+topo,defect,method,len_orig,len_min,still_success,pattern
+Cesnet1993,timer,ppo,3,3,True,reset>reset>reset
+Cesnet1993,timer,ppo,3,3,True,reset>reset>reset
+Cesnet1993,timer,ppo,3,3,True,reset>reset>reset
+Cesnet1993,timer,ppo,3,3,True,reset>reset>reset
+Cesnet1993,timer,fuzz,3,3,True,reload>jam>reset
+Cesnet1993,timer,fuzz,3,3,True,reset>jam>down
+Cesnet1993,zeroadv,ppo,3,3,True,reset>reset>reset
+Cesnet1993,zeroadv,ppo,3,3,True,reset>reset>reset
+Cesnet1993,zeroadv,ppo,4,4,True,reset>reset>reset>reset
+Cesnet1993,zeroadv,ppo,4,4,True,reset>reset>reset>reset

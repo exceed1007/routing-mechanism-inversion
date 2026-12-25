@@ -1,0 +1,17 @@
+topo,n,m,defect,method,time,cal_time
+Internetmci,12,20,timer,ppo-L,8.767,2.761
+Internetmci,12,20,timer,ppo-P,16.819,2.761
+Internetmci,12,20,timer,ppo-S,7.525,2.761
+Internetmci,12,20,timer,ppo-all,8.384,2.761
+Internetmci,12,20,zeroadv,ppo-L,7.092,2.954
+Internetmci,12,20,zeroadv,ppo-P,16.58,2.954
+Internetmci,12,20,zeroadv,ppo-S,5.284,2.954
+Internetmci,12,20,zeroadv,ppo-all,6.609,2.954
+Internetmci,12,20,nosplit,ppo-L,12.956,2.796
+Internetmci,12,20,nosplit,ppo-P,15.962,2.796
+Internetmci,12,20,nosplit,ppo-S,10.637,2.796
+Internetmci,12,20,nosplit,ppo-all,11.946,2.796
+Internetmci,12,20,metric,ppo-L,13.545,2.761
+Internetmci,12,20,metric,ppo-P,15.996,2.761
+Internetmci,12,20,metric,ppo-S,10.381,2.761
+Internetmci,12,20,metric,ppo-all,11.378,2.761

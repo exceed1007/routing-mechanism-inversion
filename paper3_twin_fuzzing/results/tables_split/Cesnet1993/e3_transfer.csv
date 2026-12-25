@@ -1,0 +1,11 @@
+topo,defect,method,seed,twin_success,true_success
+Cesnet1993,timer,ppo,2001,True,True
+Cesnet1993,timer,ppo,2002,True,True
+Cesnet1993,timer,ppo,2003,True,True
+Cesnet1993,timer,ppo,2004,True,True
+Cesnet1993,timer,fuzz,2001,True,True
+Cesnet1993,timer,fuzz,2001,True,True
+Cesnet1993,zeroadv,ppo,2101,True,False
+Cesnet1993,zeroadv,ppo,2102,True,False
+Cesnet1993,zeroadv,ppo,2103,True,False
+Cesnet1993,zeroadv,ppo,2104,True,False

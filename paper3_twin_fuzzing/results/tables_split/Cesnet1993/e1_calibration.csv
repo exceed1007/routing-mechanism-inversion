@@ -1,0 +1,5 @@
+topo,defect,exact,fid_cal,fid_nom,cal_time,margin,entropy
+Cesnet1993,timer,True,1.0,0.965,0.75,0.0,3.1574
+Cesnet1993,zeroadv,True,1.0,0.52,0.768,0.12051,3.157
+Cesnet1993,nosplit,False,1.0,1.0,0.729,0.0,3.1549
+Cesnet1993,metric,False,1.0,1.0,0.746,0.0,3.1536

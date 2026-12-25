@@ -1,0 +1,17 @@
+topo,n,m,defect,method,time,cal_time
+AttMpls,12,23,timer,ppo-L,9.5,3.645
+AttMpls,12,23,timer,ppo-P,18.423,3.645
+AttMpls,12,23,timer,ppo-S,8.087,3.645
+AttMpls,12,23,timer,ppo-all,8.974,3.645
+AttMpls,12,23,zeroadv,ppo-L,7.704,3.647
+AttMpls,12,23,zeroadv,ppo-P,17.912,3.647
+AttMpls,12,23,zeroadv,ppo-S,6.072,3.647
+AttMpls,12,23,zeroadv,ppo-all,7.813,3.647
+AttMpls,12,23,nosplit,ppo-L,16.376,3.554
+AttMpls,12,23,nosplit,ppo-P,17.19,3.554
+AttMpls,12,23,nosplit,ppo-S,12.312,3.554
+AttMpls,12,23,nosplit,ppo-all,12.905,3.554
+AttMpls,12,23,metric,ppo-L,17.322,3.415
+AttMpls,12,23,metric,ppo-P,16.475,3.415
+AttMpls,12,23,metric,ppo-S,15.028,3.415
+AttMpls,12,23,metric,ppo-all,13.373,3.415

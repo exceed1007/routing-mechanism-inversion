@@ -1,0 +1,17 @@
+topo,n,m,defect,method,time,cal_time
+Cernet,12,13,timer,ppo-L,10.649,1.401
+Cernet,12,13,timer,ppo-P,13.159,1.401
+Cernet,12,13,timer,ppo-S,6.22,1.401
+Cernet,12,13,timer,ppo-all,6.613,1.401
+Cernet,12,13,zeroadv,ppo-L,12.842,1.526
+Cernet,12,13,zeroadv,ppo-P,13.231,1.526
+Cernet,12,13,zeroadv,ppo-S,7.999,1.526
+Cernet,12,13,zeroadv,ppo-all,8.833,1.526
+Cernet,12,13,nosplit,ppo-L,8.053,1.59
+Cernet,12,13,nosplit,ppo-P,12.749,1.59
+Cernet,12,13,nosplit,ppo-S,8.1,1.59
+Cernet,12,13,nosplit,ppo-all,8.459,1.59
+Cernet,12,13,metric,ppo-L,12.612,1.517
+Cernet,12,13,metric,ppo-P,12.773,1.517
+Cernet,12,13,metric,ppo-S,12.607,1.517
+Cernet,12,13,metric,ppo-all,12.646,1.517

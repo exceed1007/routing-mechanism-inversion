@@ -1,0 +1,16 @@
+topo,defect,method,len_orig,len_min,still_success,pattern
+AttMpls,timer,ppo,3,3,True,reload>reload>reload
+AttMpls,timer,ppo,3,3,True,reload>reload>reload
+AttMpls,timer,ppo,3,3,True,reload>reload>reload
+AttMpls,timer,ppo,3,3,True,reload>reload>reload
+AttMpls,timer,fuzz,4,4,True,down>reset>down>jam
+AttMpls,timer,fuzz,4,4,True,down>reset>down>down
+AttMpls,zeroadv,ppo,3,2,True,down>down
+AttMpls,zeroadv,ppo,3,2,True,down>down
+AttMpls,zeroadv,ppo,3,2,True,down>down
+AttMpls,zeroadv,ppo,3,3,True,down>down>down
+AttMpls,zeroadv,fuzz,3,1,True,reload
+AttMpls,zeroadv,fuzz,2,1,True,reload
+AttMpls,nosplit,ppo,2,2,True,down>down
+AttMpls,nosplit,fuzz,3,3,True,reload>reset>reload
+AttMpls,nosplit,fuzz,3,2,True,reload>unjam

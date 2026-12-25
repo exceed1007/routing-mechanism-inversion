@@ -1,0 +1,11 @@
+topo,defect,variant,success,exact,fid
+Internetmci,zeroadv,oracle,1.0,True,0.9
+Internetmci,zeroadv,calibrated,1.0,False,0.9062
+Internetmci,zeroadv,obs30,0.0,False,0.8479
+Internetmci,zeroadv,motion20,1.0,False,0.9062
+Internetmci,zeroadv,sparse,1.0,True,0.9
+Internetmci,metric,oracle,0.2,True,0.7729
+Internetmci,metric,calibrated,0.4,False,0.7438
+Internetmci,metric,obs30,0.3,False,0.7562
+Internetmci,metric,motion20,0.2,True,0.7729
+Internetmci,metric,sparse,0.0,False,0.7042
